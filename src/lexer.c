@@ -7,6 +7,7 @@ char * type_to_string( i32 type )
 	return types[type];
 }
 
+
 #define NUM_KEY_WORDS 4
 char * keywords[NUM_KEY_WORDS] = { "i64", "i8", "return", "print" };
 
@@ -30,6 +31,7 @@ Lexer * init_lexer( char * source )
 	lexer->source = source;
 	return lexer;
 }
+
 
 u0 advance_lexer( Lexer * lexer )
 {
@@ -103,6 +105,7 @@ Token * get_id( Lexer * lexer )
 		return init_token( ID, line, collumn, value );
 }
 
+
 char * char_to_str( char c )
 {
 	char * str = calloc( 2, sizeof( char ) );
@@ -110,6 +113,7 @@ char * char_to_str( char c )
 	str[1] = '\0';
 	return str;
 }
+
 
 Token * advance_lexer_with_token( Lexer * lexer, i32 type, i32 line, i32 collumn, char * value )
 {

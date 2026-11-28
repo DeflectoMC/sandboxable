@@ -5,7 +5,7 @@
 
 typedef struct
 {
-enum{
+enum :i32{
 		INFIX,
 		ID,
 		COLON,
@@ -26,7 +26,8 @@ enum{
 		R_BRACKET,
 		L_BRACKET,
 		CALL,
-		ERROR
+		ERROR,
+		END,
 	}type;
 	char * value;
 	i32 line_num;

@@ -7,8 +7,6 @@
 #include <string.h>
 #include <ctype.h>
 
-
-
 typedef struct
 {
 	i32 i;
@@ -21,5 +19,6 @@ typedef struct
 char * type_to_string( i32 type );
 Token * lex( Lexer * lexer );
 Lexer * init_lexer( char * source );
+char * char_to_str( char c );
 
 #endif

@@ -3,5 +3,7 @@
 
 #include "sys/global.h"
 #include "lexer.h"
+#include "parser.h"
+#include "interpreter.h"
 
 #endif
